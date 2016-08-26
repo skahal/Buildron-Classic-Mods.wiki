@@ -1,6 +1,6 @@
 # SoundMod
 
-SoundMod allow the user to modified sounds used by the mod. It works like that:
+SoundMod allows the user to modified sounds used by the mod. It works like that:
 
 1. There is a folder named "sounds" inside the SoundMod folder, something like "Mods/SoundMod/Sounds"
 2. Inside this folder ther is a folder "current" with classic SoundMod sounds.
