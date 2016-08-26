@@ -1,4 +1,4 @@
 # Buildron Classic Mods wiki
 
-* [SoundMod](SoundMod.md)
-* [UserMod](UserMod.md)
+* [SoundMod](SoundMod)
+* [UserMod](UserMod)
