@@ -1,1 +1,4 @@
-Welcome to the Buildron-Classic-Mods wiki!
+# Buildron Classic Mods wiki
+
+* [SoundMod](SoundMod.md)
+* [UserMod](UserMod.md)
