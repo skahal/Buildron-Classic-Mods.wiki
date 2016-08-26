@@ -1,6 +1,6 @@
 # BuildMod
 
-This mod create the Buildron's classic build visual and behaviour.
+This mod create the Buildron's classic build visual and behavior.
 
 <img src="images/BuildModAndEnvironmentMod.png" width="320" />
 

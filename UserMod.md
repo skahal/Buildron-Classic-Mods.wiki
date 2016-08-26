@@ -1,4 +1,7 @@
 # UserMod
+This mod implements the classic Buildron user visual and behavior.
+
+<img src="images/UserMod.png" width="320" />
 
 ## FAQ
 
